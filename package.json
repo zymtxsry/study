@@ -1,0 +1,27 @@
+{
+  "name": "mesto-project-ff",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yandex-praktikum/mesto-project-ff.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yandex-praktikum/mesto-project-ff/issues"
+  },
+  "homepage": "https://github.com/yandex-praktikum/mesto-project-ff#readme",
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
